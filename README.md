@@ -26,7 +26,7 @@ Die APK finden Sie unter [Releases](../../releases).
 - Sprachen: Deutsch, Englisch, Spanisch, Portugiesisch, Französisch, Russisch, Ukrainisch, Polnisch, Rumänisch, Chinesisch, Japanisch, Arabisch (Einstellungen → Darstellung)
 
 ## Hilfe
-Fragen und Fehlermeldungen über den Telegram-Knopf auf der Startseite der App. Das Protokoll (Einstellungen → Hilfe & Info → Protokoll → Exportieren) hilft bei der Fehlersuche.
+Fragen und Fehlermeldungen über den Telegram-Knopf auf der Startseite der App oder direkt: [t.me/ZClone_Imperium/4](https://t.me/ZClone_Imperium/4). Das Protokoll (Einstellungen → Hilfe & Info → Protokoll → Exportieren) hilft bei der Fehlersuche.
 
 ## Unterstützen
 Wenn Ihnen die App hilft: [Spenden über Ko-fi](https://ko-fi.com/Temkina) – auch in der App unter Einstellungen → Hilfe & Info → Über.
