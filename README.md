@@ -2,7 +2,7 @@
 
 <img src="bilder/symbol.png" width="96" alt="App-Symbol">
 
-Früher „Modul-Updater“. Aktualisiert die installierten Root-Module (Magisk, KernelSU, KernelSU Next, APatch). Woher die neuen Stände kommen – GitHub Actions, Releases, Vorabversionen oder `updateJson` –, ist je Modul auswählbar.
+Aktualisiert die installierten Root-Module (Magisk, KernelSU, KernelSU Next, APatch). Woher die neuen Stände kommen – GitHub Actions, Releases, Vorabversionen oder `updateJson` –, ist je Modul auswählbar.
 
 Auch der Kernel wird geprüft: Die App sucht auf GitHub die passende AnyKernel3-Datei (gleiche KMI, gleicher Sublevel, gleiche Root-Variante, z. B. bei Wild Kernels) und übergibt sie nach einer Rückfrage an Kernel Flasher – geflasht wird dort.
 
@@ -18,8 +18,6 @@ Module lassen sich als Favoriten markieren, filtern (auch nach deaktivierten) un
 
 ## Download
 Die APK finden Sie unter [Releases](../../releases).
-
-Umstieg vom Modul-Updater: ZKManager ist für Android eine neue App (neuer Paketname). Im Modul-Updater unter Einstellungen → Sicherung exportieren, in ZKManager importieren und den GitHub-Token neu eintragen; danach kann der Modul-Updater deinstalliert werden.
 
 ## Voraussetzungen
 - Android 12 oder neuer
